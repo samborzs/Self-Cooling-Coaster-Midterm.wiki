@@ -1,3 +1,5 @@
+Parent code comes from "How to use peltier with Arduino" found in resources.    
+
     int peltier = 3;
     int power = 0;
     int peltier_level = map(power, 0, 99, 0, 255);
