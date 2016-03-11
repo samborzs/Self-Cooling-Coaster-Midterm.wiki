@@ -1,4 +1,4 @@
-Parent code comes from "How to use peltier with Arduino" found in resources.    
+Parent code comes from "How to use a peltier with Arduino" found in resources.    
 
     int peltier = 3;
     int power = 0;
